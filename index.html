@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Analytics Dashboard</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.3.2/papaparse.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📊 Zara Sales Analytics Dashboard</h1>
+
+<div class="kpi-container">
+  <div class="card">
+    <h3>Total Records</h3>
+    <p id="total"></p>
+  </div>
+  <div class="card">
+    <h3>Average Sales</h3>
+    <p id="average"></p>
+  </div>
+  <div class="card">
+    <h3>Highest Sales</h3>
+    <p id="max"></p>
+  </div>
+</div>
+
+<div class="filter-box">
+  <label>Filter by Section:</label>
+  <select id="filter"></select>
+</div>
+
+<div class="charts-grid">
+  <div class="chart-container">
+    <h3>Sales by Product Position</h3>
+    <canvas id="barChart"></canvas>
+  </div>
+
+  <div class="chart-container">
+    <h3>Price Trend</h3>
+    <canvas id="lineChart"></canvas>
+  </div>
+
+  <div class="chart-container">
+    <h3>Promotion Distribution</h3>
+    <canvas id="pieChart"></canvas>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
